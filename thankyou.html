@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ขอบคุณสำหรับคำสั่งซื้อ — Body Scent</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .thanks {
+      min-height: calc(100vh - 76px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding-block: var(--space-6);
+    }
+    .thanks__inner { max-width: 560px; }
+    .thanks__mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px;
+      height: 64px;
+      border: 1px solid var(--gold);
+      border-radius: 50%;
+      color: var(--gold-deep);
+      font-size: 1.4rem;
+      margin-bottom: var(--space-4);
+    }
+    .thanks p { margin-inline: auto; }
+    @media (max-width: 768px) {
+      .thanks { min-height: calc(100svh - 64px); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">Body Scent</a>
+      <button class="nav-toggle" type="button" aria-label="เปิดเมนู"><span></span></button>
+      <nav class="nav">
+        <a href="index.html">หน้าแรก</a>
+        <a href="index.html#moods">กลิ่นตามอารมณ์</a>
+        <a href="product.html">สินค้าทั้งหมด</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container thanks">
+    <div class="thanks__inner">
+      <span class="thanks__mark" aria-hidden="true">&#10003;</span>
+      <span class="eyebrow" style="display:block;">Thank You</span>
+      <h1>ขอบคุณสำหรับคำสั่งซื้อ</h1>
+      <hr class="divider" style="margin-inline:auto;">
+      <p class="lead">เราได้รับคำสั่งซื้อของคุณแล้ว และจะติดต่อกลับเพื่อยืนยันรายละเอียดโดยเร็วที่สุด</p>
+      <div class="mt-4">
+        <a href="index.html" class="btn">กลับหน้าแรก</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>รายการคำสั่งซื้อ — Body Scent Admin</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .admin-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: var(--space-3);
+      flex-wrap: wrap;
+      margin-bottom: var(--space-4);
+    }
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--white);
+      border: 1px solid var(--line);
+    }
+    #ordersTable {
+      width: 100%;
+      min-width: 860px;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    #ordersTable th {
+      padding: var(--space-2) var(--space-3);
+      text-align: left;
+      font-size: 0.72rem;
+      font-weight: 400;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      background: var(--cream-deep);
+      border-bottom: 1px solid var(--line-dark);
+      white-space: nowrap;
+    }
+    #ordersTable td {
+      padding: var(--space-2) var(--space-3);
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+      color: var(--ink);
+    }
+    #ordersTable tbody tr:last-child td { border-bottom: 0; }
+    #ordersTable tbody tr:hover td { background: var(--cream); }
+    #ordersTable td:first-child { white-space: nowrap; color: var(--ink-muted); }
+    #ordersTable td:nth-child(5) {
+      white-space: nowrap;
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">Body Scent</a>
+      <span class="eyebrow" style="margin:0;">Admin</span>
+    </div>
+  </header>
+
+  <main class="section section--tight">
+    <div class="container">
+
+      <div class="admin-head">
+        <div>
+          <span class="eyebrow">Orders</span>
+          <h1>รายการคำสั่งซื้อ</h1>
+          <p class="muted">เรียงจากรายการล่าสุด · ข้อมูลจาก Google Sheet อาจอัปเดตช้าไม่กี่นาที</p>
+        </div>
+        <button type="button" class="btn" onclick="location.reload()">รีเฟรช</button>
+      </div>
+
+      <div class="table-wrap">
+        <table id="ordersTable">
+          <thead>
+            <tr>
+              <th>วันเวลา</th>
+              <th>ชื่อลูกค้า</th>
+              <th>เบอร์โทร/Line</th>
+              <th>รายการสินค้า</th>
+              <th>จำนวนเงินรวม</th>
+              <th>หมายเหตุ</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

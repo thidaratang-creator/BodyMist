@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Body Scent — เติมเต็มตัวตนในแบบที่เป็นคุณ</title>
+  <meta name="description" content="Body Scent น้ำหอมฉีดตัวและโรลออน กลิ่นหอมที่ออกแบบมาเพื่อทุกอารมณ์ในแต่ละวัน — Fresh, Sweet, Confident, Romance">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Hero แบบตัวอักษรล้วน จัดกึ่งกลาง เต็มจอแรก (เฉพาะหน้านี้) */
+    .hero--center {
+      grid-template-columns: 1fr;
+      justify-items: center;
+      text-align: center;
+      position: relative;
+    }
+    .hero--center .hero__content { max-width: 760px; }
+    .hero--center .lead { margin-inline: auto; }
+    .hero--center .divider { margin-inline: auto; }
+    .hero__scroll {
+      position: absolute;
+      bottom: var(--space-4);
+      left: 50%;
+      transform: translateX(-50%);
+      width: 1px;
+      height: 56px;
+      background: linear-gradient(to bottom, var(--gold), transparent);
+    }
+    .mood-item { display: block; color: inherit; }
+    .mood-item:hover { color: inherit; }
+    .mood-item__th {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      margin-bottom: 0.25rem;
+    }
+    .mood-item .btn--link { margin-top: var(--space-3); }
+    @media (max-width: 768px) {
+      .hero--center { min-height: calc(100svh - 64px); }
+      .hero__scroll { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">Body Scent</a>
+      <button class="nav-toggle" type="button" aria-label="เปิดเมนู"><span></span></button>
+      <nav class="nav">
+        <a href="index.html" class="active">หน้าแรก</a>
+        <a href="#moods">กลิ่นตามอารมณ์</a>
+        <a href="product.html">สินค้าทั้งหมด</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Hero ===== -->
+    <section class="container hero hero--center">
+      <div class="hero__content">
+        <span class="eyebrow">Body Scent</span>
+        <h1>เติมเต็มตัวตน<br>ในแบบที่เป็นคุณ</h1>
+        <hr class="divider">
+        <p class="lead">ด้วยกลิ่นหอมที่ออกแบบมาเพื่อทุกอารมณ์ในแต่ละวัน</p>
+        <div class="mt-4">
+          <a href="product.html" class="btn">ดูสินค้าทั้งหมด</a>
+        </div>
+      </div>
+      <span class="hero__scroll" aria-hidden="true"></span>
+    </section>
+
+    <!-- ===== Moods ===== -->
+    <section id="moods" class="section section--white">
+      <div class="container">
+        <div class="section-head text-center">
+          <span class="eyebrow">Four Moods</span>
+          <h2>เลือกกลิ่นตามอารมณ์ของคุณ</h2>
+          <hr class="divider">
+          <p>สี่บุคลิกกลิ่น สำหรับทุกช่วงเวลาในแต่ละวัน</p>
+        </div>
+
+        <div class="mood-grid">
+          <a class="mood-item" data-mood="fresh" href="product.html?mood=fresh">
+            <span class="mood-dot"></span>
+            <h3 class="mt-2">Fresh</h3>
+            <span class="mood-item__th">สดชื่น</span>
+            <span class="mood-line"></span>
+            <p>ปลุกความกระปรี้กระเปร่าด้วยความหอมสะอาด โปร่งสบาย เหมือนเพิ่งอาบน้ำเสร็จใหม่ๆ พร้อมเริ่มต้นวันอย่างมีชีวิตชีวา</p>
+            <span class="btn btn--link">ดูกลิ่นนี้</span>
+          </a>
+
+          <a class="mood-item" data-mood="sweet" href="product.html?mood=sweet">
+            <span class="mood-dot"></span>
+            <h3 class="mt-2">Sweet</h3>
+            <span class="mood-item__th">หวานละมุน</span>
+            <span class="mood-line"></span>
+            <p>สัมผัสความอ่อนโยน น่ารัก และอบอุ่นใจ ผ่านกลิ่นหอมหวานแผ่วเบาที่ชวนให้รู้สึกผ่อนคลายและเข้าถึงง่าย</p>
+            <span class="btn btn--link">ดูกลิ่นนี้</span>
+          </a>
+
+          <a class="mood-item" data-mood="confident" href="product.html?mood=confident">
+            <span class="mood-dot"></span>
+            <h3 class="mt-2">Confident</h3>
+            <span class="mood-item__th">มั่นใจ</span>
+            <span class="mood-line"></span>
+            <p>เสริมบุคลิกให้ดูดี นิ่งสงบ และน่าเชื่อถือ ด้วยกลิ่นหอมสะอาดมีระดับที่พร้อมให้คุณออกไปพบเจอผู้คนได้อย่างเต็มที่</p>
+            <span class="btn btn--link">ดูกลิ่นนี้</span>
+          </a>
+
+          <a class="mood-item" data-mood="romance" href="product.html?mood=romance">
+            <span class="mood-dot"></span>
+            <h3 class="mt-2">Romance</h3>
+            <span class="mood-item__th">โรแมนติก</span>
+            <span class="mood-line"></span>
+            <p>เสน่ห์ความหอมหวานที่ลุ่มลึก อบอุ่น และน่าหลงใหล ช่วยสร้างบรรยากาศชวนฝันและทิ้งความประทับใจให้คนรอบข้างจดจำ</p>
+            <span class="btn btn--link">ดูกลิ่นนี้</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Closing CTA ===== -->
+    <section class="section section--tight">
+      <div class="container text-center">
+        <span class="eyebrow">Spray &amp; Roll-on</span>
+        <h2>ไซส์พกพา 30ml · ไซส์ปกติ 100ml · โรลออน</h2>
+        <hr class="divider">
+        <p>เริ่มต้นเพียง 89 บาท</p>
+        <div class="mt-4">
+          <a href="product.html" class="btn btn--solid">ดูสินค้าทั้งหมด</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">Body Scent</a>
+          <p class="mt-2">เติมเต็มตัวตนในแบบที่เป็นคุณ ด้วยกลิ่นหอมที่ออกแบบมาเพื่อทุกอารมณ์ในแต่ละวัน</p>
+        </div>
+        <div>
+          <h4>เมนู</h4>
+          <ul>
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="product.html">สินค้าทั้งหมด</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>กลิ่น</h4>
+          <ul>
+            <li><a href="product.html?mood=fresh">Fresh</a></li>
+            <li><a href="product.html?mood=sweet">Sweet</a></li>
+            <li><a href="product.html?mood=confident">Confident</a></li>
+            <li><a href="product.html?mood=romance">Romance</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 Body Scent</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
